@@ -157,7 +157,7 @@ Claude Code + JEECG Skills のインストール：https://help.jeecg.com/java/a
 1. **プラットフォーム機能を優先的に再利用する：** ユーザー、ロール、部門、メニュー、辞書、権限（ボタン / データ / 項目）、マルチテナント、メッセージ、スケジュールタスク、ファイルストレージ、Excel 入出力、監査ログはすべて内蔵済みです。再実装しないでください。
 2. **ローコード設定を優先する：** フォーム → Online フォーム / フォームデザイナー、承認 → BPM フロー、レポート → Online レポート / JimuReport、大画面・ダッシュボード → JimuBI、AI 機能 → AI アプリ基盤と AI フロー編成。[JeecgBoot Skills](https://github.com/jeecgboot/skills) をインストールすれば、これらを API で自動設定できます。
 3. **ソースコードは必要なときだけ生成する：** コードジェネレーター（`jeecg-codegen`）でプラットフォーム規約に沿った Controller / Service / Mapper / Entity / Vue ページを生成し、その上に業務ロジックを手書きします。
-4. **プラットフォーム規約に従う：** バックエンドのパッケージ構成は `org.jeecg.modules.<モジュール>.{controller,entity,mapper,service,vo}`、コントローラーは `JeecgController` を継承、レスポンスは `Result<T>`、検索条件は `QueryGenerator`、`jakarta` 名前空間を使用。詳細は [jeecg-boot/CLAUDE.md](./jeecg-boot/CLAUDE.md) を参照。
+4. **プラットフォーム規約に従う：** バックエンドのパッケージ構成は `org.jeecg.modules.<モジュール>.{controller,entity,mapper,service,vo}`、コントローラーは `JeecgController` を継承、レスポンスは `Result<T>`、検索条件は `QueryGenerator`、`jakarta` 名前空間を使用。詳細は [ck-server/CLAUDE.md](./ck-server/CLAUDE.md) を参照。
 5. **ローカル起動：** デフォルトアカウント `admin / 123456`、バックエンド `http://localhost:8080/jeecg-boot`、API ドキュメント `http://localhost:8080/jeecg-boot/doc.html`。
 
 

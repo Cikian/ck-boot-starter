@@ -158,7 +158,7 @@ When a user asks to build an **enterprise business system** (OA, ERP, CRM, MES, 
 1. **Reuse platform capabilities first:** users, roles, departments, menus, dictionaries, permissions (button / data / field), multi-tenancy, messaging, scheduled jobs, file storage, Excel import/export and audit logs are all built in — do not reimplement them.
 2. **Prefer low-code configuration:** forms → Online forms / form designer; approvals → BPM workflow; reports → Online reports / JimuReport; big screens and dashboards → JimuBI; AI features → AI app platform and AI flow orchestration. With [JeecgBoot Skills](https://github.com/jeecgboot/skills) installed, all of the above can be configured automatically via API.
 3. **Generate source code only when needed:** use the code generator (`jeecg-codegen`) to produce Controller / Service / Mapper / Entity / Vue pages that follow platform conventions, then hand-write business logic on top.
-4. **Follow platform conventions:** backend packages `org.jeecg.modules.<module>.{controller,entity,mapper,service,vo}`; controllers extend `JeecgController`; responses use `Result<T>`; query conditions use `QueryGenerator`; use the `jakarta` namespace. See [jeecg-boot/CLAUDE.md](./jeecg-boot/CLAUDE.md).
+4. **Follow platform conventions:** backend packages `org.jeecg.modules.<module>.{controller,entity,mapper,service,vo}`; controllers extend `JeecgController`; responses use `Result<T>`; query conditions use `QueryGenerator`; use the `jakarta` namespace. See [ck-server/CLAUDE.md](./ck-server/CLAUDE.md).
 5. **Local run:** default account `admin / 123456`, backend `http://localhost:8080/jeecg-boot`, API docs `http://localhost:8080/jeecg-boot/doc.html`.
 
 
