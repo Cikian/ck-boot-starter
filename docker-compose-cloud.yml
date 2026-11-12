@@ -2,7 +2,7 @@ version: '2'
 services:
   jeecg-boot-mysql:
     build:
-      context: ./jeecg-boot/db
+      context: ./ck-server/db
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_ROOT_HOST: '%'
@@ -45,7 +45,7 @@ services:
 
   jeecg-boot-xxljob:
      build:
-       context: ./jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob
+       context: ./ck-server/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob
      ports:
        - 9080:9080
      container_name: jeecg-boot-xxljob
@@ -60,7 +60,7 @@ services:
   jeecg-boot-nacos:
     restart: always
     build:
-      context: ./jeecg-boot/jeecg-server-cloud/jeecg-cloud-nacos
+      context: ./ck-server/jeecg-server-cloud/jeecg-cloud-nacos
     ports:
       - 8848:8848
       - 18080:18080
@@ -86,7 +86,7 @@ services:
       jeecg-boot-nacos:
         condition: service_healthy
     build:
-      context: ./jeecg-boot/jeecg-server-cloud/jeecg-system-cloud-start
+      context: ./ck-server/jeecg-server-cloud/jeecg-system-cloud-start
     container_name: jeecg-system-cloud-start
     image: jeecg-boot-system-cloud
     hostname: jeecg-boot-system
@@ -102,7 +102,7 @@ services:
       jeecg-boot-nacos:
         condition: service_healthy
     build:
-      context: ./jeecg-boot/jeecg-server-cloud/jeecg-demo-cloud-start
+      context: ./ck-server/jeecg-server-cloud/jeecg-demo-cloud-start
     container_name: jeecg-demo-start
     hostname: jeecg-boot-demo
     restart: on-failure
@@ -114,7 +114,7 @@ services:
   jeecg-boot-gateway:
     restart: on-failure
     build:
-      context: ./jeecg-boot/jeecg-server-cloud/jeecg-cloud-gateway
+      context: ./ck-server/jeecg-server-cloud/jeecg-cloud-gateway
     ports:
       - 9999:9999
     depends_on:
@@ -153,7 +153,7 @@ services:
   # jeecg-boot-sentinel:
   #    restart: on-failure
   #    build:
-  #      context: ./jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-sentinel
+  #      context: ./ck-server/jeecg-server-cloud/jeecg-visual/jeecg-cloud-sentinel
   #    ports:
   #      - 9000:9000
   #    depends_on:
@@ -169,7 +169,7 @@ services:
        
   jeecg-vue:
     build:
-      context: ./jeecgboot-vue3
+      context: ./admin-client
       dockerfile: Dockerfile.cloud
     container_name: jeecgboot-vue3-nginx-cloud
     image: jeecgboot-vue3-cloud

@@ -86,8 +86,8 @@ Plaintext
 
 ```
 ck-boot-starter/
-├── admin/       # 前端管理后台 (原 jeecgboot-vue3)
-├── server/      # 后端服务主工程 (原 jeecg-boot)
+├── admin-client/  # 前端管理后台 (原 jeecgboot-vue3)
+├── ck-server/     # 后端服务主工程 (原 jeecg-boot)
 └── README.md
 ```
 

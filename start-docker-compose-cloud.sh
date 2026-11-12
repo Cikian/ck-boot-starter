@@ -33,11 +33,11 @@ else
 fi
 
 echo "[3/5] 编译后端项目..."
-cd jeecg-boot
+cd ck-server
 mvn clean install -Pdev,SpringCloud
 
 echo "[4/5] 编译前端项目..."
-cd ../jeecgboot-vue3
+cd ../admin-client
 pnpm install
 pnpm run build:dockercloud
 cd ..

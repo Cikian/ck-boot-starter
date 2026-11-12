@@ -95,17 +95,17 @@ def check_pnpm() -> bool:
 def check_redis_connection() -> bool:
     """检查Redis连接"""
     print("\n检查Redis连接...")
-    print("⚠️ 请确保已配置Redis连接信息并在jeecg-boot项目中正确配置")
+    print("⚠️ 请确保已配置Redis连接信息并在 ck-server 项目中正确配置")
     print("⚠️ 此检查需要根据实际项目配置进行验证")
-    print("⚠️ 配置文件位置: jeecg-boot/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
+    print("⚠️ 配置文件位置: ck-server/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
     return True
 
 def check_mysql_connection() -> bool:
     """检查MySQL连接"""
     print("\n检查MySQL连接...")
-    print("⚠️ 请确保已配置MySQL连接信息并在jeecg-boot项目中正确配置")
+    print("⚠️ 请确保已配置MySQL连接信息并在 ck-server 项目中正确配置")
     print("⚠️ 此检查需要根据实际项目配置进行验证")
-    print("⚠️ 配置文件位置: jeecg-boot/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
+    print("⚠️ 配置文件位置: ck-server/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
     return True
 
 def print_mysql_config():
@@ -114,7 +114,7 @@ def print_mysql_config():
     print("""
 spring.datasource.dynamic.datasource:
   master:
-    url: jdbc:mysql://127.0.0.1:3306/jeecg-boot?characterEncoding=UTF-8&useUnicode=true&useSSL=false&tinyInt1isBit=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+    url: jdbc:mysql://127.0.0.1:3306/ck-server?characterEncoding=UTF-8&useUnicode=true&useSSL=false&tinyInt1isBit=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
     username: root       # ← 可能需要修改
     password: root       # ← 可能需要修改
     driver-class-name: com.mysql.cj.jdbc.Driver
@@ -124,7 +124,7 @@ def check_ai_vector_db() -> bool:
     """检查AI向量库(pgvector)配置"""
     print("\n检查AI知识库向量库配置...")
     print("⚠️ 如果需要使用AI知识库功能，请配置pgvector向量库")
-    print("⚠️ 配置文件位置: jeecg-boot/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
+    print("⚠️ 配置文件位置: ck-server/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
     print("\n配置参考:")
     print("""
 jeecg.ai-rag:
@@ -143,7 +143,7 @@ def check_ai_config() -> bool:
     """检查AI账号配置"""
     print("\n检查AI功能配置...")
     print("⚠️ 如果需要使用AI聊天功能，请配置AI账号信息")
-    print("⚠️ 配置文件位置: jeecg-boot/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
+    print("⚠️ 配置文件位置: ck-server/jeecg-module-system/jeecg-system-start/src/main/resources/application-dev.yml")
     print("\n配置参考:")
     print("""
 jeecg:

@@ -10,11 +10,12 @@ Plaintext
 
 ```
 ck-boot-starter/
-├── admin/                  # 前端管理后台 (基于 原 jeecgboot-vue3 改造)
-├── server/                 # 后端服务主工程 (基于 原 jeecg-boot 改造)
+├── admin-client/           # 前端管理后台 (基于 原 jeecgboot-vue3 改造)
+├── ck-server/              # 后端服务主工程 (基于 原 jeecg-boot 改造)
 │   ├── jeecg-boot-base-core
 │   ├── jeecg-boot-module
-│   └── jeecg-module-system
+│   ├── jeecg-module-system
+│   └── jeecg-server-cloud   # 微服务模块（-P SpringCloud 时启用）
 └── README.md
 ```
 

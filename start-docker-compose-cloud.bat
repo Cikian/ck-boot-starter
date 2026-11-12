@@ -56,7 +56,7 @@ if %errorlevel% neq 0 (
 )
 
 echo [3/5] 编译后端项目...
-cd jeecg-boot
+cd ck-server
 call mvn clean install -Pdev,SpringCloud
 if %errorlevel% neq 0 (
     echo [错误] 后端编译失败！
@@ -66,7 +66,7 @@ if %errorlevel% neq 0 (
 cd ..
 
 echo [4/5] 编译前端项目...
-cd jeecgboot-vue3
+cd admin-client
 call pnpm install
 if %errorlevel% neq 0 (
     echo [错误] 前端依赖安装失败！
