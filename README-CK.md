@@ -66,7 +66,29 @@ git push origin main
 
 ### 场景 A：脚手架（`ck-boot-starter`）吸收 JeecgBoot 官方更新
 
-当 JeecgBoot 官方发布新版本或安全补丁时，由脚手架维护者在 `ck-boot-starter` 项目中执行以下同步：
+当 JeecgBoot 官方发布新版本或安全补丁时，由脚手架维护者在 `ck-boot-starter` 项目中执行以下同步。
+
+#### 首次初始化（每个本地工作副本只需执行一次）
+
+`upstream` 远程属于本地 Git 配置、`official-upstream` 是本地分支，二者都**不会**随 `git clone` 自动带过来。删除本地项目重新 `clone` 后，先执行：
+
+Bash
+
+```
+cd ck-boot-starter
+
+# 1. 绑定官方上游源（只读，用于拉取官方代码）；已存在则改为 git remote set-url upstream <地址>
+git remote add upstream https://github.com/jeecgboot/JeecgBoot.git
+
+# 2. 拉取远端分支引用，并创建本地 official-upstream 跟踪 origin/official-upstream
+#    （origin 上的 official-upstream 是已按脚手架目录规范对齐的官方镜像分支）
+git fetch origin
+git switch -c official-upstream --track origin/official-upstream
+```
+
+> 说明：如果本地已有 `official-upstream` 分支，直接 `git switch official-upstream` 即可；如果 `origin` 上还没有 `official-upstream`，需要先由已有该分支的维护者推送：`git push -u origin official-upstream`。
+
+初始化完成后，每次同步官方更新按以下步骤执行：
 
 Bash
 
